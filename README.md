@@ -2,6 +2,8 @@
 
 A small, fast audio and video trimmer for Windows 10 and 11 (x64). Open a file, pick a part, export it, done.
 
+**[Download the latest release](https://github.com/maxdziubinski/Trimmer/releases/latest)** (`Trimmer-1.0-win-x64.zip`, 17 MB)
+
 Portable: unzip anywhere and run `Trimmer.exe`. Nothing to install, no network access, no background services. Keep the `lib` folder beside the program. Settings go to `Trimmer.ini` next to it, or to `%LOCALAPPDATA%` if that folder is read-only. You can also drop a file onto `Trimmer.exe` or use *Open with*.
 
 ![Trimmer with an audio file open](docs/screenshot.png)
@@ -84,4 +86,4 @@ FFmpeg is linked as DLLs that load when the first file is opened; Direct3D loads
 
 Trimmer's own code is under the [MIT licence](LICENSE).
 
-The FFmpeg DLLs in `third_party/ffmpeg` are not: they include x264 and x265 and are therefore GPL 2 or later. A packaged copy of Trimmer that contains them has to be passed on under the GPL as a whole, with the corresponding source offered. To avoid that, build FFmpeg without `--enable-gpl` and those two encoders; Trimmer's H.264 and HEVC re-encoding then stops working. Third-party licences and source locations are in [`licenses`](licenses/README.txt).
+The FFmpeg DLLs in `third_party/ffmpeg` are not: they include x264 and x265 and are therefore GPL 2 or later. A packaged copy of Trimmer that contains them has to be passed on under the GPL as a whole, with the corresponding source offered. To avoid that, build FFmpeg without `--enable-gpl` and those two encoders; Trimmer's H.264 and HEVC re-encoding then stops working. The source of FFmpeg, x264, x265, LAME and mpg123 is attached to each release. Third-party licences and further source locations are in [`licenses`](licenses/README.txt).
