@@ -1,0 +1,7 @@
+/.toolchain/
+/.rebuild/
+/build/
+/dist/
+/tests/media/
+/tests/out/
+__pycache__/
